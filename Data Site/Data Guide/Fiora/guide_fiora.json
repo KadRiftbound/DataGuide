@@ -1,0 +1,270 @@
+{
+  "legend": "Fiora",
+  "epithet": "Grand Duelist",
+  "game": "Riftbound (Riot Games TCG)",
+  "affinities": [
+    "Body",
+    "Order"
+  ],
+  "guide_status": "research-extended-hypothesis-safe",
+  "meta": {
+    "language": "fr",
+    "last_updated": "2026-03-12",
+    "confidence_policy": "Only statements traceable to cited sources are included as facts.",
+    "completeness": "partial"
+  },
+  "verified_facts": [
+    {
+      "fact": "Cette légende figure dans la liste locale de 28 légendes du projet.",
+      "source_id": "local_legend_matrix"
+    },
+    {
+      "fact": "Affinités locales confirmées: Body / Order.",
+      "source_id": "local_legend_matrix"
+    }
+  ],
+  "analysis_framework_tcg_expert": {
+    "evidence_scope": "Aucun texte de cartes Riftbound officiel disponible localement; section = hypothèses méthodologiques.",
+    "affinity_inference_model": "Hypothèses construites uniquement à partir du couple d’affinités fourni dans les données locales.",
+    "expected_archetype_profile": "Midrange board-centric",
+    "macro_gameplan": [
+      "Installer une présence de board robuste",
+      "Gagner par qualité d’échanges",
+      "Capitaliser sur la durabilité"
+    ],
+    "risk_management_points": [
+      "Peut subir les decks combo purs",
+      "Punissable si courbe manquée"
+    ],
+    "pilot_skills_to_focus": [
+      "mulligan discipline",
+      "sequencing under uncertainty",
+      "risk/reward mapping",
+      "clock management",
+      "line pruning"
+    ],
+    "training_protocol": [
+      "Jouer des sets BO5 par matchup avec side-notes systématiques",
+      "Revue VOD: identifier 3 décisions à plus fort EV perdu",
+      "Comparer plan pré-game vs exécution réelle tour par tour"
+    ]
+  },
+  "matchup_matrix": {
+    "status": "pending_verified_results",
+    "method_when_data_available": [
+      "Échantillon minimum recommandé: 100 games par macro-archétype",
+      "Segmenter play/draw et version de liste",
+      "Publier intervalle de confiance avec chaque winrate"
+    ],
+    "current_limit": "Absence de dataset compétitif Riftbound vérifié dans le dépôt"
+  },
+  "cards_and_combos": {
+    "status": "pending_official_card_pool",
+    "integration_plan": [
+      "Indexer chaque carte avec ID officiel et texte exact",
+      "Tagger rôle: tempo/removal/engine/finisher",
+      "Documenter combo uniquement avec reproduction vérifiée"
+    ],
+    "current_limit": "Card pool non fourni localement et non vérifiable en live dans cet environnement"
+  },
+  "international_sources": [
+    {
+      "id": "local_legend_matrix",
+      "type": "repository_source",
+      "path": "Data Site/Legende + Champ.txt",
+      "reliability": "provided_by_project_owner",
+      "verified_on": "2026-03-12",
+      "notes": "Contains the 28 legends and associated dual affinities used as canonical seed data."
+    },
+    {
+      "id": "riot_official_site_placeholder",
+      "type": "official",
+      "name": "Riftbound / Riot official channels",
+      "url": "https://riftbound.leagueoflegends.com/",
+      "verification_status": "pending_live_verification"
+    },
+    {
+      "id": "organized_play_placeholder",
+      "type": "official_competitive",
+      "name": "Riot Organized Play announcements",
+      "url": "https://www.riotgames.com/en/news",
+      "verification_status": "pending_live_verification"
+    },
+    {
+      "id": "network_limitation_2026_03_12",
+      "type": "environment_note",
+      "summary": "Impossible de vérifier en live des sources internationales depuis cet environnement (HTTP 403 proxy).",
+      "evidence": [
+        "curl -I https://www.riotgames.com -> 403",
+        "curl -L https://duckduckgo.com/html/?q=Riftbound+TCG+28+legends -> 403"
+      ],
+      "policy": "Ne pas introduire de faits externes non vérifiés; ne conserver que des hypothèses analytiques explicitement marquées."
+    },
+    {
+      "id": "shared_research_matrix",
+      "type": "repository_source",
+      "path": "Data Site/riftbound_international_research_matrix.json",
+      "verification_status": "verified_local"
+    }
+  ],
+  "research_log": {
+    "status": "partial_blocked",
+    "verified_local_sources": [
+      "Data Site/Legende type.txt"
+    ],
+    "blocked_external_verification": "HTTP 403 via proxy dans cet environnement",
+    "decision": "Enrichissement méthodologique maximal sans ajout de faits externes non vérifiés",
+    "updated_on": "2026-03-12"
+  },
+  "next_data_to_collect": [
+    "Texte officiel des cartes de la légende",
+    "Résultats événementiels officiels (tournois/open play)",
+    "Listes de decks top cut vérifiées",
+    "Commentaires d’experts reconnus avec preuve (interviews, analyses signées)"
+  ],
+  "data_collection_protocol": {
+    "tier_1_official": [
+      "Site officiel Riftbound",
+      "News Riot Games",
+      "Règlement Organized Play"
+    ],
+    "tier_2_event_data": [
+      "Decklists top cut avec publication officielle",
+      "Résultats round-by-round sourcés"
+    ],
+    "tier_3_expert_commentary": [
+      "Analyses signées de joueurs compétitifs identifiables",
+      "Interviews vidéo horodatées"
+    ],
+    "rejection_rules": [
+      "Source anonyme sans preuve",
+      "Recopie sans lien primaire",
+      "Tier lists sans méthodologie explicite"
+    ]
+  },
+  "kpi_framework": {
+    "pilot_kpis": [
+      "Winrate par archétype adverse (aggro/midrange/control/combo)",
+      "Mulligan keep-rate des mains à 2/3/4 ressources",
+      "Taux de conversion quand initiative obtenue avant tour 4",
+      "Taux de létal manqué (lethal missed opportunities)",
+      "Hand efficiency: cartes mortes en main au tour de défaite"
+    ],
+    "deck_kpis": [
+      "Courbe moyenne jouée (et non seulement incluse)",
+      "Densité d’interaction tôt (T1-T3)",
+      "Part des victoires via board vs burst/engine",
+      "Résilience post-wipe (board recovery index)"
+    ]
+  },
+  "research_backlog_international": [
+    {
+      "priority": 1,
+      "source": "https://riftbound.leagueoflegends.com/",
+      "reason": "Source primaire officielle du jeu"
+    },
+    {
+      "priority": 2,
+      "source": "https://www.riotgames.com/en/news",
+      "reason": "Annonces officielles et changements de règles"
+    },
+    {
+      "priority": 3,
+      "source": "Canaux compétitifs officiels Riftbound (quand publiés)",
+      "reason": "Métagame, decklists, résultats événementiels"
+    }
+  ],
+  "quality_assurance": {
+    "fact_vs_hypothesis": "Toute affirmation non sourcée officiellement reste dans des champs d’hypothèse.",
+    "machine_readable_ready": true,
+    "last_schema_review": "2026-03-12",
+    "schema_version": "2.0",
+    "global_matrix_link": "Data Site/riftbound_international_research_matrix.json"
+  },
+  "global_research_enrichment": {
+    "scope": "Enrichissement global orienté recherche compétitive et QA dataset.",
+    "what_is_verified_now": [
+      "Identité de légende locale",
+      "Couple d’affinités local"
+    ],
+    "what_remains_unverified_live": [
+      "Pool de cartes officiel détaillé",
+      "Règles complètes versionnées",
+      "Résultats compétitifs consolidés"
+    ],
+    "how_to_upgrade_to_verified": [
+      "Ingestion des annonces officielles versionnées (patch/rules notes).",
+      "Lien primaire obligatoire pour chaque decklist/match result.",
+      "Historisation des changements de méta par fenêtre temporelle (hebdo/mensuelle)."
+    ]
+  },
+  "competitive_lab_protocol": {
+    "session_design": {
+      "block_size_games": 20,
+      "recommended_total_games_per_legend": 200,
+      "segmentation": [
+        "on_play",
+        "on_draw",
+        "vs aggro",
+        "vs midrange",
+        "vs control",
+        "vs combo"
+      ]
+    },
+    "capture_fields": [
+      "opponent_archetype_label",
+      "open_hand_resource_count",
+      "turn_of_first_major_swing",
+      "win_condition_realized",
+      "loss_reason_primary",
+      "misplay_flags"
+    ],
+    "review_cadence": [
+      "Daily quick review (15min)",
+      "Weekly deep review (90min)",
+      "Patch-day reset review"
+    ]
+  },
+  "matchup_statistics_spec": {
+    "minimum_sample_warning_threshold": 30,
+    "recommended_confidence_reporting": "Wilson interval 95%",
+    "required_slices": [
+      "overall",
+      "on_play",
+      "on_draw",
+      "by opponent macro-archetype"
+    ],
+    "anti_bias_checks": [
+      "Exclude mirror inflation when publishing global WR",
+      "Tag tournament tier and player MMR/Elo proxy when available"
+    ]
+  },
+  "deckbuilding_constraints_framework": {
+    "core_package_method": "Définir noyau non négociable (cartes clés) puis slots flex par méta.",
+    "curve_targets_hypothesis": [
+      "Early interaction density target",
+      "Midgame stabilization target",
+      "Closing package density target"
+    ],
+    "tech_slots_policy": [
+      "2-6 slots dédiés au field attendu",
+      "Chaque tech doit avoir au moins 2 matchups cibles"
+    ],
+    "sideboard_note": "À activer seulement si le format officiel Riftbound le confirme."
+  },
+  "expert_opinion_ingestion": {
+    "accepted_formats": [
+      "Article signé",
+      "VOD/commentaire horodaté",
+      "Interview avec identité vérifiable"
+    ],
+    "required_metadata": [
+      "expert_name",
+      "credential",
+      "publication_url",
+      "timestamp",
+      "claim_type(fact/opinion)"
+    ],
+    "weighting_rule": "L’opinion n’écrase jamais un fait officiel; elle sert à prioriser les tests."
+  }
+}
