@@ -1,0 +1,57 @@
+{
+  "project": "Riftbound research source matrix",
+  "updated_on": "2026-03-12",
+  "reliability_policy": {
+    "allow": [
+      "official publisher pages",
+      "official organized-play docs",
+      "officially posted decklists/results",
+      "named expert analysis with primary evidence"
+    ],
+    "deny": [
+      "anonymous tier lists",
+      "secondary reposts without primary link",
+      "AI summaries without citations"
+    ]
+  },
+  "international_sources_priority": [
+    {
+      "priority": 1,
+      "name": "Riftbound official site",
+      "url": "https://riftbound.leagueoflegends.com/",
+      "type": "official_primary"
+    },
+    {
+      "priority": 2,
+      "name": "Riot Newsroom",
+      "url": "https://www.riotgames.com/en/news",
+      "type": "official_primary"
+    },
+    {
+      "priority": 3,
+      "name": "Riot Games Home",
+      "url": "https://www.riotgames.com/",
+      "type": "official_primary"
+    },
+    {
+      "priority": 4,
+      "name": "Official Organized Play announcements",
+      "url": "https://www.riotgames.com/en/esports",
+      "type": "official_competitive"
+    }
+  ],
+  "cross_verification_rules": [
+    "Any gameplay/mechanics claim must be backed by at least one official source.",
+    "Metagame claim requires event sample size, event date, and decklist provenance.",
+    "Expert opinion must cite identity + channel + timestamp and remain tagged as opinion."
+  ],
+  "environment_checks": {
+    "network_status": "blocked_by_proxy_403",
+    "attempted_on": "2026-03-12",
+    "attempted_commands": [
+      "curl -I https://riftbound.leagueoflegends.com/ --max-time 20",
+      "curl -I https://www.riotgames.com/en/news --max-time 20",
+      "curl -I https://playruneterra.com/ --max-time 20"
+    ]
+  }
+}
